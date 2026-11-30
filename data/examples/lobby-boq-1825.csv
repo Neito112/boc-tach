@@ -1,0 +1,27 @@
+﻿STT,ky_hieu_ban_ve,ma_hieu_cong_tac,danh_muc_cong_tac,don_vi,so_bo_phan,dien_giai_tinh_toan,khoi_luong_1_bo_phan,khoi_luong_toan_bo,ghi_chu
+1,261119_Entrance Lobby.dwg,21.01,Vách ngăn xanh (HX-NT-NetCat) — diện tích 1 mặt,m2,1,"(11122-5648,6)/1000 x 3,0",16.42,16.42,
+2,261119_Entrance Lobby.dwg,21.02,Vách ngăn xanh — diện tích 2 mặt (tấm 2 mặt),m2,1,"(11122-5648,6)/1000 x 3,0 x 2",32.84,32.84,
+3,261119_Entrance Lobby.dwg,21.03,"Vách ngăn C1 khác (hồi dọc + mảnh bắc + xiên, NetCat 17/18/19mm) — diện tích 1 mặt",m2,1,"(10023,1-5401,4)/1000 x 3,0",13.865,13.865,"Chưa kiểm chứng: Chieu cao chua xac minh (hoi doc/manh bac co the cao 2200 theo cua, khong phai 3000); can doi chieu mat dung"
+4,261119_Entrance Lobby.dwg,21.13,Vách ngăn (NetCat) C3 — diện tích 1 mặt (tổng cạnh dài piece chính),m2,1,"5519.0/1000 x 3,0 (tong 11 piece)",16.557,16.557,
+5,261119_Entrance Lobby.dwg,21.15,Vách ngăn (NetCat) C5 — diện tích 1 mặt (tổng cạnh dài piece chính),m2,1,"4635.5/1000 x 3,0 (tong 11 piece)",13.907,13.907,
+6,261119_Entrance Lobby.dwg,21.17,Vách ngăn (NetCat) C7 — diện tích 1 mặt (tổng cạnh dài piece chính),m2,1,"2599.8/1000 x 3,0 (tong 5 piece)",7.799,7.799,
+7,261119_Entrance Lobby.dwg,22.0,Cửa DOR_CTP_Mot-Canh,cái,1,1 bộ,1,1,Mới đếm số lượng: Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien
+8,261119_Entrance Lobby.dwg,22.0,Cửa DOR_Cua-2-Canh,cái,1,3 bộ,3,3,Mới đếm số lượng: Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien
+9,261119_Entrance Lobby.dwg,22.0,Cửa DW_CuaGo_1Canh-Mo1Chieu,cái,1,2 bộ,2,2,Mới đếm số lượng: Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien
+10,261119_Entrance Lobby.dwg,23.01,Kính mặt đứng 1100x2900 (tấm),m2,1,"9 tam x 1,1 x 2,9",28.71,28.71,
+11,261119_Entrance Lobby.dwg,24.ANSI31,Gạch/thạch cao (hatch ANSI31) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch ANSI31 (36 hatch),0.159,0.159,
+12,261119_Entrance Lobby.dwg,24.ANSI31,Gạch/thạch cao (hatch ANSI31) — layer HX-NT-NetThayNT,m2,1,Tong dien tich hatch ANSI31 (2 hatch),0.039,0.039,
+13,261119_Entrance Lobby.dwg,24.ANSI32,Gạch/thạch cao (hatch ANSI32) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch ANSI32 (50 hatch),7.882,7.882,
+14,261119_Entrance Lobby.dwg,24.ARCONC,Bê tông (hatch AR-CONC) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch AR-CONC (26 hatch),65.07,65.07,
+15,261119_Entrance Lobby.dwg,24.ARCONC,Bê tông (hatch AR-CONC) — layer HX-XD-HATCH,m2,1,Tong dien tich hatch AR-CONC (24 hatch),0.6,0.6,
+16,261119_Entrance Lobby.dwg,24.ARRROOF,Mái (hatch AR-RROOF) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch AR-RROOF (2 hatch),9.951,9.951,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern AR-RROOF — can user xac nhan
+17,261119_Entrance Lobby.dwg,24.FP1,Sàn (hatch FP_1 — chưa xác định loại) — layer HX-XD-HATCH,m2,1,Tong dien tich hatch FP_1 (8 hatch),3.537,3.537,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern FP_1 — can user xac nhan
+18,261119_Entrance Lobby.dwg,24.FP2,Sàn (hatch FP_2 — chưa xác định loại) — layer HX-XD-HATCH,m2,1,Tong dien tich hatch FP_2 (4 hatch),0.335,0.335,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern FP_2 — can user xac nhan
+19,261119_Entrance Lobby.dwg,24.FP3,Sàn (hatch FP_3 — chưa xác định loại) — layer HX-XD-HATCH,m2,1,Tong dien tich hatch FP_3 (17 hatch),5.727,5.727,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern FP_3 — can user xac nhan
+20,261119_Entrance Lobby.dwg,24.SOLID,Vật liệu đặc (hatch SOLID — chưa xác định) — layer A-GLAZ-CURT,m2,1,Tong dien tich hatch SOLID (3 hatch),0.022,0.022,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern SOLID — can user xac nhan
+21,261119_Entrance Lobby.dwg,24.SOLID,Vật liệu đặc (hatch SOLID — chưa xác định) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch SOLID (19 hatch),2.581,2.581,Chưa kiểm chứng: Chua xac dinh vat lieu that cua pattern SOLID — can user xac nhan
+22,261119_Entrance Lobby.dwg,24.WOOD8,Gỗ (hatch WOOD8) — layer HX-NT-HATCH,m2,1,Tong dien tich hatch WOOD8 (32 hatch),23.271,23.271,
+23,261119_Entrance Lobby.dwg,25.01,Thép hộp 50x50 (khung/đố),cái,1,57 cái,57,57,Mới đếm số lượng: Chua co chieu dai moi cay (can mo block definition); chua quy doi kg
+24,261119_Entrance Lobby.dwg,25.0,Chi tiết 'nẹp',cái,1,17 cái,17,17,Mới đếm số lượng: Chua xac dinh vat lieu/chieu dai — can mo block definition
+25,261119_Entrance Lobby.dwg,25.0,Chi tiết 'khe',cái,1,21 cái,21,21,Mới đếm số lượng: Chua xac dinh vat lieu/chieu dai — can mo block definition
+26,261119_Entrance Lobby.dwg,25.0,Chi tiết 'opda rs',cái,1,9 cái,9,9,Mới đếm số lượng: Chua xac dinh vat lieu/chieu dai — can mo block definition

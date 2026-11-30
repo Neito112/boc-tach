@@ -1,0 +1,270 @@
+{
+ "meta": {
+  "drawing": "261119_Entrance Lobby.dwg",
+  "rev": "task 20261130-182534 (1073 vat the)",
+  "date": "2026-11-30",
+  "note": "Boc tach tu selection 1073 vat the (4 view: C1-C8). Cao vach 3000 do tu mat dung."
+ },
+ "items": [
+  {
+   "code": "21.01",
+   "description": "Vách ngăn xanh (HX-NT-NetCat) — diện tích 1 mặt",
+   "unit": "m2",
+   "qty": 16.42,
+   "formula": "(11122-5648,6)/1000 x 3,0",
+   "source": "Mat bang C1 (NetCat) + mat dung C2 (cao 3000)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "21.02",
+   "description": "Vách ngăn xanh — diện tích 2 mặt (tấm 2 mặt)",
+   "unit": "m2",
+   "qty": 32.84,
+   "formula": "(11122-5648,6)/1000 x 3,0 x 2",
+   "source": "Nhu tren; quy tac partition boc-tach (so lop tam 2 mat)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "21.03",
+   "description": "Vách ngăn C1 khác (hồi dọc + mảnh bắc + xiên, NetCat 17/18/19mm) — diện tích 1 mặt",
+   "unit": "m2",
+   "qty": 13.865,
+   "formula": "(10023,1-5401,4)/1000 x 3,0",
+   "source": "Mat bang C1 (NetCat); cao 3000 gia dinh theo mat dung",
+   "status": "unverified",
+   "gap": "Chieu cao chua xac minh (hoi doc/manh bac co the cao 2200 theo cua, khong phai 3000); can doi chieu mat dung"
+  },
+  {
+   "code": "21.13",
+   "description": "Vách ngăn (NetCat) C3 — diện tích 1 mặt (tổng cạnh dài piece chính)",
+   "unit": "m2",
+   "qty": 16.557,
+   "formula": "5519.0/1000 x 3,0 (tong 11 piece)",
+   "source": "Mat bang C3 (NetCat); cao 3000 tu mat dung",
+   "status": "measured",
+   "gap": "Chua tru lo cua (cua dem rieng); chua tach vach xien (do aligned)"
+  },
+  {
+   "code": "21.15",
+   "description": "Vách ngăn (NetCat) C5 — diện tích 1 mặt (tổng cạnh dài piece chính)",
+   "unit": "m2",
+   "qty": 13.907,
+   "formula": "4635.5/1000 x 3,0 (tong 11 piece)",
+   "source": "Mat bang C5 (NetCat); cao 3000 tu mat dung",
+   "status": "measured",
+   "gap": "Chua tru lo cua (cua dem rieng); chua tach vach xien (do aligned)"
+  },
+  {
+   "code": "21.17",
+   "description": "Vách ngăn (NetCat) C7 — diện tích 1 mặt (tổng cạnh dài piece chính)",
+   "unit": "m2",
+   "qty": 7.799,
+   "formula": "2599.8/1000 x 3,0 (tong 5 piece)",
+   "source": "Mat bang C7 (NetCat); cao 3000 tu mat dung",
+   "status": "measured",
+   "gap": "Chua tru lo cua (cua dem rieng); chua tach vach xien (do aligned)"
+  },
+  {
+   "code": "22.0",
+   "description": "Cửa DOR_CTP_Mot-Canh",
+   "unit": "cái",
+   "qty": 1,
+   "formula": "1 bộ",
+   "source": "Block A-DOOR trong selection (ten block)",
+   "status": "measured-count",
+   "gap": "Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien"
+  },
+  {
+   "code": "22.0",
+   "description": "Cửa DOR_Cua-2-Canh",
+   "unit": "cái",
+   "qty": 3,
+   "formula": "3 bộ",
+   "source": "Block A-DOOR trong selection (ten block)",
+   "status": "measured-count",
+   "gap": "Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien"
+  },
+  {
+   "code": "22.0",
+   "description": "Cửa DW_CuaGo_1Canh-Mo1Chieu",
+   "unit": "cái",
+   "qty": 2,
+   "formula": "2 bộ",
+   "source": "Block A-DOOR trong selection (ten block)",
+   "status": "measured-count",
+   "gap": "Kich thuoc lay tu ten block; chua kiem tra khung/canh/phu kien"
+  },
+  {
+   "code": "23.01",
+   "description": "Kính mặt đứng 1100x2900 (tấm)",
+   "unit": "m2",
+   "qty": 28.71,
+   "formula": "9 tam x 1,1 x 2,9",
+   "source": "Panel NetThayNT 1100x2900 o mat dung C2/C4/C6/C8",
+   "status": "measured",
+   "gap": "Chua phan loai kinh (cuong luc/dan/low-e); khung/do tinh rieng"
+  },
+  {
+   "code": "24.ANSI31",
+   "description": "Gạch/thạch cao (hatch ANSI31) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 0.159,
+   "formula": "Tong dien tich hatch ANSI31 (36 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "24.ANSI31",
+   "description": "Gạch/thạch cao (hatch ANSI31) — layer HX-NT-NetThayNT",
+   "unit": "m2",
+   "qty": 0.039,
+   "formula": "Tong dien tich hatch ANSI31 (2 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "24.ANSI32",
+   "description": "Gạch/thạch cao (hatch ANSI32) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 7.882,
+   "formula": "Tong dien tich hatch ANSI32 (50 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "24.ARCONC",
+   "description": "Bê tông (hatch AR-CONC) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 65.07,
+   "formula": "Tong dien tich hatch AR-CONC (26 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "24.ARCONC",
+   "description": "Bê tông (hatch AR-CONC) — layer HX-XD-HATCH",
+   "unit": "m2",
+   "qty": 0.6,
+   "formula": "Tong dien tich hatch AR-CONC (24 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "24.ARRROOF",
+   "description": "Mái (hatch AR-RROOF) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 9.951,
+   "formula": "Tong dien tich hatch AR-RROOF (2 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern AR-RROOF — can user xac nhan"
+  },
+  {
+   "code": "24.FP1",
+   "description": "Sàn (hatch FP_1 — chưa xác định loại) — layer HX-XD-HATCH",
+   "unit": "m2",
+   "qty": 3.537,
+   "formula": "Tong dien tich hatch FP_1 (8 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern FP_1 — can user xac nhan"
+  },
+  {
+   "code": "24.FP2",
+   "description": "Sàn (hatch FP_2 — chưa xác định loại) — layer HX-XD-HATCH",
+   "unit": "m2",
+   "qty": 0.335,
+   "formula": "Tong dien tich hatch FP_2 (4 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern FP_2 — can user xac nhan"
+  },
+  {
+   "code": "24.FP3",
+   "description": "Sàn (hatch FP_3 — chưa xác định loại) — layer HX-XD-HATCH",
+   "unit": "m2",
+   "qty": 5.727,
+   "formula": "Tong dien tich hatch FP_3 (17 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern FP_3 — can user xac nhan"
+  },
+  {
+   "code": "24.SOLID",
+   "description": "Vật liệu đặc (hatch SOLID — chưa xác định) — layer A-GLAZ-CURT",
+   "unit": "m2",
+   "qty": 0.022,
+   "formula": "Tong dien tich hatch SOLID (3 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern SOLID — can user xac nhan"
+  },
+  {
+   "code": "24.SOLID",
+   "description": "Vật liệu đặc (hatch SOLID — chưa xác định) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 2.581,
+   "formula": "Tong dien tich hatch SOLID (19 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "unverified",
+   "gap": "Chua xac dinh vat lieu that cua pattern SOLID — can user xac nhan"
+  },
+  {
+   "code": "24.WOOD8",
+   "description": "Gỗ (hatch WOOD8) — layer HX-NT-HATCH",
+   "unit": "m2",
+   "qty": 23.271,
+   "formula": "Tong dien tich hatch WOOD8 (32 hatch)",
+   "source": "Hatch trong selection (Area tu COM)",
+   "status": "measured",
+   "gap": ""
+  },
+  {
+   "code": "25.01",
+   "description": "Thép hộp 50x50 (khung/đố)",
+   "unit": "cái",
+   "qty": 57,
+   "formula": "57 cái",
+   "source": "Block 'sat hop 50x50' trong selection",
+   "status": "measured-count",
+   "gap": "Chua co chieu dai moi cay (can mo block definition); chua quy doi kg"
+  },
+  {
+   "code": "25.0",
+   "description": "Chi tiết 'nẹp'",
+   "unit": "cái",
+   "qty": 17,
+   "formula": "17 cái",
+   "source": "Block trong selection",
+   "status": "measured-count",
+   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+  },
+  {
+   "code": "25.0",
+   "description": "Chi tiết 'khe'",
+   "unit": "cái",
+   "qty": 21,
+   "formula": "21 cái",
+   "source": "Block trong selection",
+   "status": "measured-count",
+   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+  },
+  {
+   "code": "25.0",
+   "description": "Chi tiết 'opda rs'",
+   "unit": "cái",
+   "qty": 9,
+   "formula": "9 cái",
+   "source": "Block trong selection",
+   "status": "measured-count",
+   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+  }
+ ]
+}

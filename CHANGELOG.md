@@ -1,5 +1,14 @@
 # Changelog — boc-tach
 
+## 0.1.1 — 2026-11-30
+
+Patch: bổ sung kiến thức từ task dim lại 1073 vật thể (task palette 20261130-182534, bản vẽ Entrance Lobby).
+
+- Quy tắc đo: `data/measurement-rules.json` → partition: chiều cao vách (Z) lấy từ mặt đứng cùng cụm khi mặt bằng không ghi cao độ (đế 100 + thân 2900 = 3000); glass: module kính Lobby 1100, khe 100, nẹp 20 gộp vào module (không dim riêng).
+- Ví dụ mới: `data/examples/lobby-takeoff-1825.json` + `data/examples/lobby-boq-1825.csv` (BOQ 26 dòng: 12 đo được, 7 mới đếm, 7 chưa kiểm chứng, 0 thiếu dữ liệu).
+- Học liên tục: `learning-log.md` — mục dim lại 1073 vật thể + bóc tách 4 view (kính 9 tấm 1100×2900 = 28,71 m²; hatch↔vật liệu AR-CONC 65,67 m², WOOD8 23,271 m², ANSI32 7,882 m², ANSI31 0,198 m²; thép hộp 50×50: 57 cái; cửa 6 bộ có tên + 16 mảnh chưa đọc được tên).
+- Lấp khoảng trống v0.1.0: chiều cao vách (Z) đã có — còn lại: FP_1/2/3 + SOLID chưa xác định vật liệu thật; thép hộp chưa có chiều dài từng cây; 16 mảnh cửa chưa đọc được tên.
+
 ## 0.1.0 — 2026-11-30
 
 Bản đầu tiên: gói kiến thức bóc tách khối lượng (quantity takeoff) kiến trúc / nội thất, generic — không gắn tên sản phẩm hay 1 bản vẽ.
