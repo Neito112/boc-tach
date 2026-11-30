@@ -1,0 +1,7 @@
+STT,ky_hieu_ban_ve,ma_hieu_cong_tac,danh_muc_cong_tac,don_vi,so_bo_phan,dien_giai_tinh_toan,khoi_luong_1_bo_phan,khoi_luong_toan_bo,ghi_chu
+1,261119_Entrance Lobby.dwg,,Vách ngăn NetCat — chiều dài,m,1,"36+4601,4+5648,6+800+36",11.122,11.122,"Dày 30 mm; cao: chưa có dữ liệu"
+2,261119_Entrance Lobby.dwg,,Vách ngăn NetCat — diện tích mặt bằng,m2,1,"11,122×0,030",0.334,0.334,
+3,261119_Entrance Lobby.dwg,,Mặt đứng 6 cụm — 47 module,m2,1,"Cộng dồn 47 module rộng×cao",146.107,146.107,"Khe/chỉ đo riêng, không cộng vào panel"
+4,261119_Entrance Lobby.dwg,,Cửa gỗ 1 cánh 900×2200,cái,1,"Đếm INSERT block DW_CuaGo_1Canh-Mo1Chieu",1,1,"Lỗ 1014"
+5,261119_Entrance Lobby.dwg,,Cửa 2 cánh DOR_Cua-2-Canh,cái,8,"Đếm INSERT",8,8,"Lỗ 1504"
+6,261119_Entrance Lobby.dwg,,Ốp cột opcot — chu vi × cao,m2,1,"4,128×3,000",12.384,12.384,"Chưa kiểm chứng file out trên VM"

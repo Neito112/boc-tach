@@ -1,0 +1,25 @@
+﻿STT,ky_hieu_ban_ve,ma_hieu_cong_tac,danh_muc_cong_tac,don_vi,so_bo_phan,dien_giai_tinh_toan,khoi_luong_1_bo_phan,khoi_luong_toan_bo,ghi_chu
+1,261119_Entrance Lobby.dwg,20.01,Vách ngăn NetCat — chiều dài (dài X),m,1,"36+4601,4+5648,6+800+36",11.122,11.122,
+2,261119_Entrance Lobby.dwg,20.02,Vách ngăn NetCat — diện tích mặt bằng,m2,1,"11,122×0,030",0.334,0.334,
+3,261119_Entrance Lobby.dwg,20.03,Vách ngăn NetCat — diện tích mặt đứng,m2,,,,,"Chưa có dữ liệu: Thiếu chiều cao vách (Z) — mặt đứng cao 2900/3000 là cao module, chưa gắn với cao vách"
+4,261119_Entrance Lobby.dwg,20.04,Vách ngăn NetCat — thể tích,m3,,,,,Chưa có dữ liệu: Thiếu chiều cao vách (Z)
+5,261119_Entrance Lobby.dwg,20.05,"Khung vách NetCat (11 khung, 6 cụm mặt bằng)",cái,1,"Đếm khung trong dimplan1588.json (cụm 1, 3, 5, 7, 9, 11)",11,11,
+6,261119_Entrance Lobby.dwg,24.01,Cửa gỗ 1 cánh 900×2200 (block DW_CuaGo_1Canh-Mo1Chieu),cái,1,"Đếm INSERT; insert (379839,9; -461960,6), xoay 180°",1,1,
+7,261119_Entrance Lobby.dwg,24.02,Cửa 2 cánh DOR_Cua-2-Canh (lỗ 1504),cái,1,"Đếm INSERT (cụm 3: 2, cụm 5: 1, cụm 7: 1, cụm 9: 2, cụm 11: 2)",8,8,
+8,261119_Entrance Lobby.dwg,21.01,Mặt đứng 6 cụm — 47 module (rộng×cao cộng dồn),m2,1,Cộng dồn 47 module; module chuẩn 1100×2900; cửa 1504×3000,146.107,146.107,
+9,261119_Entrance Lobby.dwg,21.02,Mặt đứng cụm cửa B (1014×3000),m2,1,"1,014×3,000",3.042,3.042,
+10,261119_Entrance Lobby.dwg,21.03,Ốp cột opcot — chu vi × cao,m2,1,"4,128×3,000 (chu vi 4×1032; cao 3000)",12.384,12.384,Chưa kiểm chứng: File opcot_draw_out.json / opcot_verify_out.json không có trên VM
+11,261119_Entrance Lobby.dwg,21.04,Ốp cột opcot — mối/chỉ chia tấm (3 ngang + 1 dọc),m,,,,,Chưa có dữ liệu: Chưa tổng hợp dài mối từ script
+12,261119_Entrance Lobby.dwg,14.01,Tường XD — dày 230,m,,,,,Chưa có dữ liệu: Chỉ có 1 dim dày 230; 245 thực thể HX-XD-TUONG chưa đo dài từng đoạn
+13,261119_Entrance Lobby.dwg,28.01,Hatch AR-CONC (gợi ý: bê tông) — khu 350,cái,1,Đếm theo mẫu hatch,14,14,Mới đếm số lượng: Chưa đối chiếu vật liệu thật; chưa đo diện tích từng hatch
+14,261119_Entrance Lobby.dwg,28.02,Hatch ANSI32 — khu 350,cái,1,Đếm theo mẫu hatch,25,25,Mới đếm số lượng: Chưa đối chiếu vật liệu thật; chưa đo diện tích từng hatch
+15,261119_Entrance Lobby.dwg,28.03,Hatch ANSI31 — khu 350,cái,1,Đếm theo mẫu hatch,8,8,Mới đếm số lượng: Chưa đối chiếu vật liệu thật; chưa đo diện tích từng hatch
+16,261119_Entrance Lobby.dwg,28.04,Hatch WOOD8 (gợi ý: gỗ) — khu 350,cái,1,Đếm theo mẫu hatch,5,5,Mới đếm số lượng: Chưa đối chiếu vật liệu thật; chưa đo diện tích từng hatch
+17,261119_Entrance Lobby.dwg,28.05,Hatch SOLID — khu 350,cái,1,Đếm theo mẫu hatch,7,7,Mới đếm số lượng: Chưa đối chiếu vật liệu thật; chưa đo diện tích từng hatch
+18,261119_Entrance Lobby.dwg,32.01,Tủ PCCC FF_TuPCCC1,cái,1,Đếm INSERT block FF_TuPCCC 2-5706083-A_MB_T2,2,2,
+19,261119_Entrance Lobby.dwg,26.01,Mullion 100×200mm,cái,1,Đếm INSERT,1,1,
+20,261119_Entrance Lobby.dwg,26.02,Mullion 50×100mm,cái,1,Đếm INSERT,1,1,
+21,261119_Entrance Lobby.dwg,28.06,Diện tích sàn từng phòng,m2,,,,,Chưa có dữ liệu: 0 text tên phòng trong Lobby; chưa đo đường bao sàn từng phòng
+22,261119_Entrance Lobby.dwg,27.01,Kính vách (A-GLAZ-CURT / A-GLAZ-CWMG) — khu 350,cái,1,Đếm 4+4 trong khu 350,8,8,Mới đếm số lượng: Chưa đo rộng×cao từng tấm; dày/loại kính chưa có dữ liệu
+23,261119_Entrance Lobby.dwg,11.01,Khoảng trục (grid) ~9676,m,1,Đo X tại cùng Y (cụm 1: 372612 → 382288),9.676,9.676,
+24,261119_Entrance Lobby.dwg,11.02,Vòng cung lớn — dây (chord),m,1,"X 371647,8–383516,9; R 185.000, võng 94,7/97,7",11.869,11.869,
