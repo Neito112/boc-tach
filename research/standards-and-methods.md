@@ -6,6 +6,20 @@
 
 ---
 
+## 0. ⚠️ CẢNH BÁO — Toàn bộ khung 2021 trong file này đã hết hiệu lực từ 01/7/2026
+
+> **Bổ sung 2026-12-01 (v0.2.0).** Mọi trích dẫn TT 11/12/13/2021, NĐ 15/06/10/2021 trong file này — kể cả bảng §1.1 dưới đây (cột "Còn hiệu lực") — nay là **tham chiếu lịch sử**, không còn là quy định đang bắt buộc. **Không sửa nội dung gốc §1–§5** (giữ lại để đối chiếu lịch sử); khi dùng phải đọc kèm khung hiện hành.
+
+| Nội dung | Chi tiết |
+|---|---|
+| **Hết hiệu lực 01/7/2026** | Luật 135/2025/QH15 + NĐ 206/207/210/217/2026/NĐ-CP bãi bỏ NĐ 15/06/10/2021; TT 36/37/38/2026/TT-BXD thay thế TT 11/12/13/2021 (TT 37/2026 giữ phần chỉ tiêu KTKT; phần đo bóc chuyển sang QĐ 1041). |
+| **Hiện hành** | **QĐ 1041/QĐ-BXD** (26/6/2026, Hướng dẫn xác định khối lượng công trình — mức **tham khảo**, không phải văn bản quy phạm) + TT 36/2026 (chi phí) + TT 37/2026 (chỉ tiêu KTKT) + TT 38/2026 (định mức xây dựng, gồm Phụ lục VII định mức sử dụng vật liệu). |
+| **Thuật ngữ** | "Đo bóc khối lượng" → **"xác định khối lượng công trình"**. |
+| **Hệ quả** | QĐ 1041 **không còn quy tắc đo chi tiết theo từng công tác** (§5.x Phụ lục VI TT 13 cũ) — chỉ còn 6 nguyên tắc + 3 giai đoạn hình thành chi phí + 4 loại khối lượng. Các §5.x trong gói này giữ lại làm **thực hành tham chiếu**. Khối lượng từ **BIM/phần mềm đạt yêu cầu được dùng, không bắt buộc đo lại thủ công từ 2D**. |
+| **Khung hiện hành đầy đủ** | Xem `research/construction-dossier.md` (§1 khung pháp lý + bảng thay thế, §1.3 độ sâu theo giai đoạn, §3 hao hụt, §4 kết cấu + MEP, §5 TCVN, §6 chỗ chưa chắc chắn). |
+
+---
+
 ## 1. Chuẩn đo bóc tách
 
 ### 1.1. Việt Nam — văn bản pháp quy (bắt buộc với dự án dùng vốn nhà nước / lập dự toán theo quy định BXD)

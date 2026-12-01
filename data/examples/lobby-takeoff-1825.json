@@ -3,7 +3,7 @@
   "drawing": "261119_Entrance Lobby.dwg",
   "rev": "task 20261130-182534 (1073 vat the)",
   "date": "2026-11-30",
-  "note": "Boc tach tu selection 1073 vat the (4 view: C1-C8). Cao vach 3000 do tu mat dung."
+  "note": "Boc tach tu selection 1073 vat the (4 view: C1-C8). Cao vach 3000 do tu mat dung. Do lai DXF 2026-12-01 (research/lobby-unverified-measurements.md): thep hop 50 cay x 2,9 m; nep/khe 22 cay x 2,9 m; opda 12 tam 1,1x2,9; cao hoi doc C1 3000 da kiem chung; nguon kinh sua C4/C6."
  },
  "items": [
   {
@@ -32,9 +32,9 @@
    "unit": "m2",
    "qty": 13.865,
    "formula": "(10023,1-5401,4)/1000 x 3,0",
-   "source": "Mat bang C1 (NetCat); cao 3000 gia dinh theo mat dung",
-   "status": "unverified",
-   "gap": "Chieu cao chua xac minh (hoi doc/manh bac co the cao 2200 theo cua, khong phai 3000); can doi chieu mat dung"
+   "source": "Mat bang C1 (NetCat); cao 3000 da kiem chung bang DXF 2026-12-01 (hoi doc phai dinh mat dung C2)",
+   "status": "measured",
+   "gap": ""
   },
   {
    "code": "21.13",
@@ -102,7 +102,7 @@
    "unit": "m2",
    "qty": 28.71,
    "formula": "9 tam x 1,1 x 2,9",
-   "source": "Panel NetThayNT 1100x2900 o mat dung C2/C4/C6/C8",
+   "source": "Panel NetThayNT 1100x2900 o mat dung C4/C6 (6+3 tam)",
    "status": "measured",
    "gap": "Chua phan loai kinh (cuong luc/dan/low-e); khung/do tinh rieng"
   },
@@ -229,42 +229,42 @@
   {
    "code": "25.01",
    "description": "Thép hộp 50x50 (khung/đố)",
-   "unit": "cái",
-   "qty": 57,
-   "formula": "57 cái",
-   "source": "Block 'sat hop 50x50' trong selection",
-   "status": "measured-count",
-   "gap": "Chua co chieu dai moi cay (can mo block definition); chua quy doi kg"
+   "unit": "m",
+   "qty": 145.0,
+   "formula": "50 cay x 2,9 m",
+   "source": "Block 'sat hop 50x50' trong selection + do lai DXF 2026-12-01 (50 cay trong 4 view)",
+   "status": "measured",
+   "gap": "Chua quy doi kg — be day thanh ong chua biet (chi co mat cat ngoai 50x50); neu chay suot xuong san thi dai 3000/cay = 150,0 m"
   },
   {
    "code": "25.0",
    "description": "Chi tiết 'nẹp'",
-   "unit": "cái",
-   "qty": 17,
-   "formula": "17 cái",
-   "source": "Block trong selection",
-   "status": "measured-count",
-   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+   "unit": "m",
+   "qty": 63.8,
+   "formula": "22 cay x 2,9 m",
+   "source": "Block 'nep' trong selection + do lai DXF 2026-12-01 (22 cay)",
+   "status": "measured",
+   "gap": "Vat lieu nep chua xac dinh (chi biet mat cat 20x10)"
   },
   {
    "code": "25.0",
    "description": "Chi tiết 'khe'",
-   "unit": "cái",
-   "qty": 21,
-   "formula": "21 cái",
-   "source": "Block trong selection",
-   "status": "measured-count",
-   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+   "unit": "m",
+   "qty": 63.8,
+   "formula": "22 cay x 2,9 m",
+   "source": "Block 'khe' trong selection + do lai DXF 2026-12-01 (22 cay)",
+   "status": "measured",
+   "gap": "Vat lieu khe chua xac dinh (mat cat 100x45)"
   },
   {
    "code": "25.0",
    "description": "Chi tiết 'opda rs'",
-   "unit": "cái",
-   "qty": 9,
-   "formula": "9 cái",
-   "source": "Block trong selection",
-   "status": "measured-count",
-   "gap": "Chua xac dinh vat lieu/chieu dai — can mo block definition"
+   "unit": "m2",
+   "qty": 38.28,
+   "formula": "12 tam x 1,1 x 2,9",
+   "source": "Block 'opda rs' trong selection + do lai DXF 2026-12-01 (12 tam)",
+   "status": "measured",
+   "gap": "Vat lieu opda chua xac dinh (tam 1100x30); dai tong 12 x 2,9 = 34,8 m"
   }
  ]
 }

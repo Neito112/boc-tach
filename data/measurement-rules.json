@@ -44,9 +44,64 @@
    "id": "closed-chain",
    "rule": "Chuỗi đo đóng kín thì tổng để dạng tham chiếu (…), không đóng kín chuỗi (ISO 129-1).",
    "source": "ISO 129-1:2018; thực hành Lobby — tổng vách xanh (11122)"
+  },
+  {
+   "id": "tt13-historical",
+   "rule": "Các quy tắc đo chi tiết theo công tác trích từ TT 13/2021/TT-BXD Phụ lục VI §5.x là THAM CHIẾU LỊCH SỬ / THỰC HÀNH — TT 13/2021 hết hiệu lực 01/7/2026, QĐ 1041 hiện hành không còn quy tắc chi tiết theo công tác (chỉ 6 nguyên tắc + giai đoạn + loại khối lượng). Dùng §5.x làm cách đo thực hành; khi hợp đồng/hồ sơ mời thầu quy định khác thì theo hợp đồng.",
+   "source": "research/construction-dossier.md §1, §6 (QĐ 1041/QĐ-BXD; TT 37/2026/TT-BXD)"
+  },
+  {
+   "id": "qd1041-principles",
+   "rule": "6 nguyên tắc xác định khối lượng (QĐ 1041, Mục I): (1) khối lượng khớp mức độ chi tiết của hồ sơ; (2) tính đúng, đủ theo thiết kế + chỉ dẫn kỹ thuật + tiêu chuẩn; (3) tương ứng với loại giá xây dựng (suất vốn / giá nhóm công tác / giá bộ phận / đơn giá chi tiết); (4) phân loại theo bộ phận/hệ thống/công tác; (5) ghi rõ cơ sở xác định (bản vẽ, BIM, phần mềm); (6) kiểm tra/rà soát được, truy xuất được.",
+   "source": "QĐ 1041/QĐ-BXD, Mục I (qua research/construction-dossier.md §1.3)"
+  },
+  {
+   "id": "lifecycle-depth",
+   "rule": "Độ sâu bóc tách theo giai đoạn hình thành chi phí: sơ bộ TMĐT chỉ mức quy mô (diện tích sàn, chiều dài tuyến); TKCS/TMĐT theo bộ phận + hệ thống kỹ thuật (chưa tới từng công tác); TKKT/TKBVTC/dự toán tới từng công tác (chi tiết nhất, tên + đơn vị khớp mã định mức TT 38/2026); thi công/hoàn công đo lại khối lượng thực tế đã nghiệm thu. Không có % sai số cho phép nào được quy định trong văn bản tra được — không tự đặt % sai số.",
+   "source": "QĐ 1041/QĐ-BXD Mục II–III + Phụ lục I–II (qua research/construction-dossier.md §1.3, §6)"
+  },
+  {
+   "id": "bim-software",
+   "rule": "Khối lượng trích xuất từ mô hình BIM đạt yêu cầu hoặc phần mềm/công cụ số được dùng để xác định chi phí thì DÙNG ĐƯỢC, không bắt buộc xác định lại thủ công từ bản vẽ 2D. Điều kiện: mô hình đã được kiểm tra/rà soát; phản ánh rõ phạm vi, bộ phận, hệ thống; đối tượng có đủ thông tin; bảo đảm truy xuất, tổng hợp, kiểm tra được.",
+   "source": "QĐ 1041/QĐ-BXD, Mục IV (qua research/construction-dossier.md §1.3)"
+  },
+  {
+   "id": "wastage-order",
+   "rule": "Khối lượng đo là NET tại vị trí lắp đặt (không cộng hao hụt). Lượng đặt mua = lượng thành phẩm ÷ (1 − h), với h là tỷ lệ hao hụt tính trên ĐẦU VÀO (không nhân thêm h% vào thành phẩm). Định mức sử dụng vật liệu (PL VII TT 38/2026) ĐÃ bao gồm hao hụt khâu thi công — KHÔNG cộng thêm một lần nữa. Hao hụt nằm trong đơn giá, không nằm trong khối lượng đo.",
+   "source": "PL VII TT 38/2026/TT-BXD (qua research/construction-dossier.md §3.1–3.2; data/wastage.csv)"
+  },
+  {
+   "id": "takeoff-markup",
+   "rule": "Đánh dấu đo bóc làm trên BẢN SAO / bản markup riêng (layer/file riêng), giữ bản gốc không sửa; mỗi dòng BOQ = 1 màu/hatch riêng trên bản vẽ.",
+   "source": "ISBM ch.3 §3.2; Agile marked-up plans (qua research/takeoff-drawing-technique.md §1)"
+  },
+  {
+   "id": "takeoff-tag",
+   "rule": "Mỗi vùng đo gắn tag chứa mã BOQ trùng mã cột (3) Bảng chi tiết (TT 13/2021 §II.1.4c); tag đặt bằng leader trỏ đúng vùng đo; mã ổn định, không đánh lại khi bản vẽ đổi revision.",
+   "source": "TT 13/2021 PL VI §II.1.4c (lịch sử); research/takeoff-drawing-technique.md §3"
+  },
+  {
+   "id": "takeoff-legend",
+   "rule": "Mỗi tờ markup đều có legend màu/hatch ↔ mã BOQ ↔ tên hạng mục ↔ đơn vị; không có legend thì markup không đọc được độc lập.",
+   "source": "Agile (Keep the legend on every sheet); research/takeoff-drawing-technique.md §1"
+  },
+  {
+   "id": "takeoff-sketch",
+   "rule": "Hình phức tạp chia nhỏ thành hình chuẩn rồi cộng/trừ từng phần, mỗi phần đánh số; trừ lỗ ghi rõ từng lỗ (vị trí + kích thước); công thức viết ngay cạnh hình; số đo giả định đánh dấu riêng.",
+   "source": "ISBM ch.3 §4–§5 (qua research/takeoff-drawing-technique.md §2)"
+  },
+  {
+   "id": "takeoff-traceability",
+   "rule": "Từ 1 dòng BOQ phải tìm được bản vẽ → view → vùng/tag → số đo; ngược lại từ 1 vùng trên bản vẽ phải tìm được dòng BOQ. Kiểm tra bằng đối chiếu tổng dài ↔ chu vi mặt bằng, số cửa ↔ door schedule, diện tích sàn ↔ room schedule.",
+   "source": "ISBM ch.3 §1, §7; TT 13/2021 §II.1.4a,c (lịch sử); research/takeoff-drawing-technique.md §3"
+  },
+  {
+   "id": "takeoff-unidentified-hatch",
+   "rule": "Hatch chưa xác định vật liệu thật (vd FP_1/2/3, SOLID, AR-RROOF ở Lobby) thì trên bản đo bóc chỉ ghi mã pattern + diện tích + dấu '?', KHÔNG gán tên vật liệu, KHÔNG tô màu vật liệu.",
+   "source": "Thực hành Lobby 2026-11-30 + đo lại DXF 2026-12-01 (research/lobby-unverified-measurements.md)"
   }
  ],
- "note": "Quy tắc đo bóc tách generic cho kiến trúc / nội thất. Mỗi quy tắc ghi rõ nguồn. VN = Thông tư 13/2021/TT-BXD Phụ lục VI (gốc hiện hành tại VN); NRM2 = RICS NRM2 (chuẩn đo chi tiết quốc tế). Chỗ nào chỉ là thực hành chung (không trích được điều khoản) thì ghi rõ.",
+ "note": "Quy tắc đo bóc tách generic cho kiến trúc / nội thất. Mỗi quy tắc ghi rõ nguồn. KHUNG PHÁP LÝ MỚI (từ 01/7/2026): toàn bộ khung 2021 (NĐ 15/06/10/2021, TT 11/12/13/2021) hết hiệu lực — thay bằng Luật 135/2025/QH15 + NĐ 206/207/210/217/2026 + TT 36/37/38/2026 + QĐ 1041/QĐ-BXD. Thuật ngữ đổi 'đo bóc khối lượng' → 'xác định khối lượng công trình'. QĐ 1041 là HƯỚNG DẪN mức tham khảo (không phải văn bản quy phạm) và KHÔNG còn quy tắc đo chi tiết theo công tác (§5.x TT 13 cũ) — các quy tắc §5.x trong file này giữ lại làm THAM CHIẾU LỊCH SỬ / THỰC HÀNH đang dùng trên thị trường, không trình bày như quy định đang bắt buộc. Xem research/construction-dossier.md. VN = TT 13/2021 Phụ lục VI (lịch sử); NRM2 = RICS NRM2.",
  "package": "boc-tach",
  "rules": [
   {
@@ -67,7 +122,7 @@
    "name_vi": "Vách ngăn",
    "opening_nrm2": "Không trừ lỗ ≤ 1 m²; vách chỉ đứt tại lỗ cao toàn phần",
    "opening_vn": "Không trừ lỗ < 0,25 m² (hoàn thiện §5.13a)",
-   "source": "TT 13/2021/TT-BXD Phụ lục VI §5.13a; RICS NRM2 §20; thực hành Lobby (vách xiên ~1,5°); thực hành Lobby 2026-11-30 (task 20261130-182534): cao vách 3000 đo từ mặt đứng C2/C4/C6/C8",
+   "source": "TT 13/2021/TT-BXD Phụ lục VI §5.13a; RICS NRM2 §20; thực hành Lobby (vách xiên ~1,5°); thực hành Lobby 2026-11-30 (task 20261130-182534): cao vách 3000 đo từ mặt đứng C2/C4/C6/C8; cao hồi dọc C1 3000 đã kiểm chứng bằng DXF 2026-12-01 (research/lobby-unverified-measurements.md)",
    "unit": "m2"
   },
   {
@@ -182,7 +237,7 @@
    "name_vi": "Kính",
    "opening_nrm2": "Như VN",
    "opening_vn": "Trừ theo ngưỡng finishes khi kính nằm trong diện tích tường/trần đo",
-   "source": "RICS NRM2 §27; thực hành chung (chưa trích được điều khoản chi tiết từ bản gốc); thực hành Lobby 2026-11-30: 9 tấm 1100x2900 = 28,71 m²",
+   "source": "RICS NRM2 §27; thực hành chung (chưa trích được điều khoản chi tiết từ bản gốc); thực hành Lobby: 9 tấm 1100x2900 = 28,71 m², chỉ ở mặt đứng C4 (6) + C6 (3) — nguồn cũ ghi C2/C4/C6/C8 là sai, đã sửa 2026-12-01 (research/lobby-unverified-measurements.md)",
    "unit": "m2",
    "unit_extra": "m (khung/nẹp/keo); cái (kẹp, bản lề)"
   },
@@ -236,8 +291,115 @@
    "opening_vn": "Không trừ lỗ rỗng < 1 m² (TT 13/2021 §5.5)",
    "source": "TT 13/2021/TT-BXD Phụ lục VI §5.5; RICS NRM2",
    "unit": "m2"
+  },
+  {
+   "id": "rebar",
+   "name_en": "Reinforcement steel",
+   "name_vi": "Cốt thép",
+   "method": "Phân loại theo loại thép (thường/dự ứng lực, trơn/vằn), mác thép, nhóm thép, ĐƯỜNG KÍNH, bộ phận kết cấu (móng, cột, tường…), điều kiện thi công. Gồm: thép + mối nối chồng, nối ren, nối ống, miếng đệm, con kê, bu lông liên kết, thép biện pháp. Trọng lượng theo trọng lượng riêng theo đường kính danh nghĩa. Chiều dài neo/nối lấy theo THIẾT KẾ + TCVN 5574 — không tự đặt công thức.",
+   "unit": "kg / tấn",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.6 (lịch sử); TCVN 5574:2012 (neo/nối); TCVN 6084:2012 (ký hiệu 10 Ø8 a100)"
+  },
+  {
+   "id": "excavation",
+   "name_en": "Excavation and filling",
+   "name_vi": "Đào, đắp đất",
+   "method": "Phân loại theo nhóm/loại công tác, cấp đất/đá, độ sâu, bề rộng hố đào, điều kiện + biện pháp thi công (thủ công/cơ giới); đắp theo loại vật liệu đắp, độ dày lớp, độ chặt yêu cầu. Tính theo kích thước bản vẽ, tiêu chuẩn thi công/nghiệm thu; KHÔNG tính thêm độ nở rời, co ngót, hao hụt; không tính riêng khối lượng đất/đá khác cấp nếu < 1 m³.",
+   "unit": "m3",
+   "opening_vn": "Không tính riêng khối lượng khác cấp < 1 m³ (§5.2)",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.2 (lịch sử)"
+  },
+  {
+   "id": "pile",
+   "name_en": "Piles",
+   "name_vi": "Cọc",
+   "method": "Phân loại theo vật liệu (tre, gỗ, BTCT, thép…), kích thước (dài/ĐK/tiết diện), biện pháp (đóng/ép), độ sâu, cấp đất đá, điều kiện thi công; độ sâu đo dọc trục cọc từ mặt đất tới cao độ mũi cọc.",
+   "unit": "cái / m",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.7 (lịch sử)"
+  },
+  {
+   "id": "waterproofing",
+   "name_en": "Waterproofing",
+   "name_vi": "Chống thấm",
+   "method": "Đo theo m² bề mặt cần chống thấm × số lớp (màng khò, màng tự dính, sơn quét), cộng cổ ống/phễu thu (cái); ghi rõ chủng loại + chiều dày lớp. Chưa có mục riêng trong PL VI TT 13 — quy tắc này là thực hành chung, chưa có điều khoản VN trích dẫn.",
+   "unit": "m2; cái (cổ ống/phễu)",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "Thực hành chung — chưa có điều khoản trích dẫn (research/construction-dossier.md §4.1, §6)"
+  },
+  {
+   "id": "pipe",
+   "name_en": "Pipes",
+   "name_vi": "Đường ống",
+   "method": "Phân loại theo loại ống, kích thước, vật liệu; dài đo DỌC ĐƯỜNG TRUNG TÂM ỐNG; ống cấp nước phân phối + thoát nước đo GỒM chiều dài phụ kiện và van; ống thoát nước (mưa/bẩn) KHÔNG tính chiều dài phần hố ga/hố thu/hố thăm chiếm chỗ; ghi rõ vật liệu, kiểu nối, ĐK ống, yêu cầu lót ống.",
+   "unit": "m",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.10 (lịch sử)"
+  },
+  {
+   "id": "mep-electrical",
+   "name_en": "Electrical installation",
+   "name_vi": "Điện",
+   "method": "Ống luồn dây (m, theo tuyến + hộp nối), dây/cáp (m, theo tiết diện + số lõi), tủ điện (cái), ổ cắm/công tắc (cái), đèn (cái, theo loại + công suất), aptomat/thiết bị đóng cắt (cái). Phân loại theo từng loại vật tư, phụ kiện, thông số kỹ thuật theo sơ đồ hệ thống, có tính điểm cong/gấp khúc, modul lắp đặt, chiều cao/độ sâu lắp đặt.",
+   "unit": "m (ống/dây/cáp); cái (thiết bị/phụ kiện)",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.14 (mức chung, lịch sử) + thực hành chung — chưa có điều khoản trích dẫn riêng cho từng loại"
+  },
+  {
+   "id": "mep-plumbing",
+   "name_en": "Plumbing installation",
+   "name_vi": "Cấp thoát nước",
+   "method": "Ống cấp/thoát (m, theo §5.10 — dọc tim ống, gồm phụ kiện/van, trừ phần hố ga chiếm chỗ), van/khóa (cái), thiết bị vệ sinh: chậu rửa, bồn cầu, sen tắm, vòi (cái/bộ), phễu thu sàn (cái), bể nước/hố ga (cái/m³).",
+   "unit": "m (ống); cái/bộ (thiết bị)",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.10 + §5.14–5.15 (mức chung, lịch sử) + thực hành chung"
+  },
+  {
+   "id": "mep-hvac",
+   "name_en": "HVAC",
+   "name_vi": "Thông gió / điều hòa",
+   "method": "Ống gió (m² diện tích tôn — chu vi × dài, phân loại theo tiết diện/vật liệu/cách nhiệt), miệng gió (cái, theo kích thước/loại), quạt/điều hòa VRV/multi (cái/bộ), ống đồng + bảo ôn (m), ống thoát nước ngưng (m). Chưa có điều khoản VN trích dẫn cho ống gió m² / miệng gió cái — căn cứ NRM2 §38 + thực hành chung.",
+   "unit": "m2 (ống gió); m (ống đồng); cái (miệng gió/thiết bị)",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "NRM2 §38 (Mechanical services) + thực hành chung; TCVN 5687:2010 là tiêu chuẩn THIẾT KẾ thông gió/ĐHKK, không quy định đo bóc"
+  },
+  {
+   "id": "mep-equipment",
+   "name_en": "Equipment installation",
+   "name_vi": "Lắp đặt thiết bị",
+   "method": "Phân loại theo loại thiết bị/tổ hợp/hệ thống, modul, kiểu liên kết, biện pháp + điều kiện thi công; GỒM tất cả phụ kiện hoàn thiện tại chỗ + thiết bị phục vụ kiểm tra, chạy thử, vận hành tạm.",
+   "unit": "cái/bộ/hệ",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.15 (lịch sử)"
+  },
+  {
+   "id": "scaffold",
+   "name_en": "Scaffolding",
+   "name_vi": "Giàn giáo",
+   "method": "Gồm lắp dựng + tháo dỡ; theo chủng loại (tre/gỗ/thép/công cụ), mục đích (trong/ngoài/hoàn thiện trụ/cột độc lập), thời gian sử dụng, số lần luân chuyển; giàn giáo ngoài theo diện tích hình chiếu đứng mặt ngoài; giàn giáo trong theo hình chiếu bằng, chỉ tính khi cao > 3,6 m (lấy 3,6 m làm gốc, mỗi +1,2 m thêm 1 lớp, tăng chưa đủ 0,6 m không tính).",
+   "unit": "m2",
+   "opening_vn": "—",
+   "opening_nrm2": "—",
+   "source": "TT 13/2021 PL VI §5.16 (lịch sử)"
   }
  ],
- "updated": "2026-11-30",
- "version": "0.1.0"
+ "updated": "2026-12-01",
+ "version": "0.2.0",
+ "framework": {
+  "current": "QĐ 1041/QĐ-BXD (26/6/2026, hiệu lực 01/7/2026) + TT 36/37/38/2026/TT-BXD + NĐ 206/207/210/217/2026/NĐ-CP + Luật 135/2025/QH15",
+  "expired": "TT 13/2021/TT-BXD (đo bóc), TT 12/2021/TT-BXD (định mức), TT 11/2021/TT-BXD (hồ sơ thiết kế) — hết hiệu lực 01/7/2026",
+  "terminology": "đo bóc khối lượng → xác định khối lượng công trình",
+  "qd1041_level": "Hướng dẫn mức tham khảo, không phải văn bản quy phạm (Điều 3 QĐ 1041: được làm khác nhưng phải giải trình được)",
+  "source": "research/construction-dossier.md"
+ }
 }
